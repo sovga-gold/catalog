@@ -133,5 +133,20 @@
   "stock": "Под заказ",
   "photo": "img/gold_set.jpg",
   "illus": true
+ },
+ {
+  "id": "ЖВ-010",
+  "ru": "Золотой кулон-сердце на цепочке, 6 г",
+  "uz": "Zanjirli yurak shaklidagi tilla kulon, 6 g",
+  "cat_ru": "Ювелирка",
+  "cat_uz": "Zargarlik",
+  "price": "8900000",
+  "desc_ru": "Золотой кулон-сердце с гранёным узором на цепочке. Вес 6 г вместе с цепочкой. Пробу уточняйте у менеджера.",
+  "desc_uz": "Qirrali naqshli yurak shaklidagi tilla kulon, zanjiri bilan. Zanjiri bilan og'irligi 6 g. Probasini menejerdan so'rang.",
+  "mat_ru": "Золото",
+  "mat_uz": "Oltin",
+  "weight": "6 г",
+  "stock": "Уточнять",
+  "photo": "img/JV010.jpg"
  }
 ]
